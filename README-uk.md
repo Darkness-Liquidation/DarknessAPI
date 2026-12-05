@@ -61,7 +61,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("com.github.Darkness-Liquidation:DarknessAPI:1.2.2")
+    compileOnly("com.github.Darkness-Liquidation:DarknessAPI:1.2.3")
 }
 ```
 
@@ -74,7 +74,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly 'com.github.Darkness-Liquidation:DarknessAPI:1.2.2'
+    compileOnly 'com.github.Darkness-Liquidation:DarknessAPI:1.2.3'
 }
 ```
 
@@ -92,7 +92,7 @@ dependencies {
     <dependency>
         <groupId>com.github.Darkness-Liquidation</groupId>
         <artifactId>DarknessAPI</artifactId>
-        <version>1.2.2</version>
+        <version>1.2.3</version>
         <scope>provided</scope>
     </dependency>
 </dependencies>

@@ -4,11 +4,12 @@ plugins {
 }
 
 group = "com.github.Darkness-Liquidation"
-version = "1.2.2"
+version = "1.2.3"
 description = "DarknessAPI"
 
 java {
-    toolchain.languageVersion.set(JavaLanguageVersion.of(22))
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
     withSourcesJar()
 }
 
@@ -37,7 +38,7 @@ publishing {
         create<MavenPublication>("maven") {
             groupId = "com.github.Darkness-Liquidation"
             artifactId = "DarknessAPI"
-            version = "1.2.2"
+            version = "1.2.3"
             from(components["java"])
         }
     }
